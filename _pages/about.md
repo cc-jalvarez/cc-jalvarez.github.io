@@ -8,10 +8,10 @@ redirect_from:
   - /about.html
 ---
 
-I am a senior researcher at the Santander AI Lab.
+I am a senior researcher at the Santander AI Lab in Madrid, Spain.
 
 My work studies machine learning systems for algorithmic decision-making with a focus on social, regulatory, and legal questions. 
-I am currently interested in responsible AI within digital banking.
+I am currently interested in responsible, trustworthy, and governable agentic systems within banking.
 For papers and preprints, see my [Google Scholar](https://scholar.google.com/citations?hl=it&view_op=list_works&gmla=AC6lMd8Ud2MbFYnNEDotPb1NjTu3AOp8-9uVIrS4I0gFhOAszCLioVnuMZG8pS7SjvWeBoj1wTzQXoTL8_2vRSuQ&user=SD_BQEoAAAAJ).
 
 Previously, I did a post-doc with [Jesse Davis](https://people.cs.kuleuven.be/~jesse.davis/) and [Wouter Verbeke](https://ai.kuleuven.be/members/00054694) at the [DTAI Lab](https://wms.cs.kuleuven.be/dtai).
