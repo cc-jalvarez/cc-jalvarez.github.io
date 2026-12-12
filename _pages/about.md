@@ -16,7 +16,7 @@ For papers and preprints, see my [Google Scholar](https://scholar.google.com/cit
 
 Previously, I did a post-doc with [Jesse Davis](https://people.cs.kuleuven.be/~jesse.davis/) and [Wouter Verbeke](https://ai.kuleuven.be/members/00054694) at the [DTAI Lab](https://wms.cs.kuleuven.be/dtai).
 I obtained my PhD from Scuola Normale Superiore, advised by [Salvatore Ruggieri](http://pages.di.unipi.it/ruggieri/), during which I was also a research fellow at the [KDD Lab](https://kdd.isti.cnr.it/) and a Marie Skłodowska-Curie fellow with [NoBIAS ITN](https://nobias-project.eu/).
-Before academia I worked as a risk modeler at Deloitte.
+I worked as a risk modeler at Deloitte before academia.
 For more about me, see my [CV](/files/AlvarezJoseCV.pdf).
 
 <!---
